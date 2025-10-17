@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/BarberApp/static/css/main.fcf6b6b4.css",
+    "main.js": "/BarberApp/static/js/main.0a32641a.js",
+    "index.html": "/BarberApp/index.html",
+    "main.fcf6b6b4.css.map": "/BarberApp/static/css/main.fcf6b6b4.css.map",
+    "main.0a32641a.js.map": "/BarberApp/static/js/main.0a32641a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fcf6b6b4.css",
+    "static/js/main.0a32641a.js"
+  ]
+}
